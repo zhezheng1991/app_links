@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run FastAPI dev server",
+			"type": "shell",
+			"command": "./.venv/bin/python",
+			"args": [
+				"-m",
+				"uvicorn",
+				"app.main:app",
+				"--port",
+				"28765"
+			],
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}

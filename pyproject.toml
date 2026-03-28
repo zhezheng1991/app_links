@@ -1,0 +1,36 @@
+[project]
+name = "zzclaw"
+version = "0.1.0"
+description = "FastAPI service that hosts a DeepAgents-powered workspace assistant with skill management."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiosqlite>=0.21.0",
+    "deepagents>=0.0.10",
+    "fastapi>=0.116.0",
+    "httpx>=0.28.1",
+    "langchain-openai>=0.3.31",
+    "pydantic-settings>=2.10.1",
+    "python-dotenv>=1.1.1",
+    "uvicorn[standard]>=0.35.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.4.0",
+    "ruff>=0.12.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

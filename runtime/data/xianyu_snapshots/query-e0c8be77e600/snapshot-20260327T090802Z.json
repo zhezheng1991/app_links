@@ -1,0 +1,14 @@
+{
+  "query": "16G DDR4 内存条 的",
+  "extracted_at": "2026-03-27T09:08:24.963198+00:00",
+  "source": "dom",
+  "sample_count": 0,
+  "range": null,
+  "median": null,
+  "suspicious": [],
+  "listings": [],
+  "notes": [
+    "Interactive login was enabled. If Xianyu showed a QR code, the browser stayed open until login finished or timed out.",
+    "Listings were extracted from the rendered DOM because the search API payload did not expose normalized item rows."
+  ]
+}

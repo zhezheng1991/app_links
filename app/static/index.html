@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ZZClaw</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="panel">
+        <div class="section-head">
+          <h1>Skills</h1>
+          <button id="refresh-skills" type="button">刷新列表</button>
+        </div>
+        <form id="skill-form">
+          <h2>本地 Skill</h2>
+          <input id="skill-slug" placeholder="slug" required>
+          <textarea id="skill-content" placeholder="SKILL.md 内容" rows="8" required></textarea>
+          <button type="submit">新增本地 Skill</button>
+        </form>
+        <form id="remote-skill-form">
+          <h2>在线 Skill</h2>
+          <input id="remote-skill-slug" placeholder="slug" required>
+          <input id="remote-skill-url" placeholder="原始 SKILL.md URL" required>
+          <button type="submit">导入在线 Skill</button>
+        </form>
+        <ul id="skills-list"></ul>
+        <section class="skill-detail">
+          <h2>Skill 内容</h2>
+          <pre id="skill-detail">点击左侧 skill 查看内容</pre>
+        </section>
+      </aside>
+      <main class="panel panel-main">
+        <header>
+          <h1>ZZClaw Chat</h1>
+          <button id="new-chat">新建会话</button>
+        </header>
+        <section class="chat-grid">
+          <section class="stream-panel">
+            <h2>正文输出</h2>
+            <div id="chat-log" class="log-panel"></div>
+          </section>
+          <section class="stream-panel">
+            <h2>思考步骤</h2>
+            <div id="thought-log" class="log-panel log-panel-secondary"></div>
+          </section>
+          <section class="stream-panel">
+            <h2>工具状态</h2>
+            <div id="skill-hit-log" class="status-chip">当前未命中 Skill</div>
+            <div id="tool-log" class="log-panel log-panel-secondary"></div>
+          </section>
+          <section class="stream-panel stream-panel-results">
+            <h2>自动化结果</h2>
+            <div id="automation-result" class="result-panel">
+              <div class="result-empty">命中自动化 skill 后，会在这里显示结构化执行结果，例如闲鱼样本或 Jenkins 构建队列信息。</div>
+            </div>
+          </section>
+        </section>
+        <form id="chat-form">
+          <textarea id="chat-input" placeholder="输入消息" rows="4" required></textarea>
+          <button type="submit">发送</button>
+        </form>
+      </main>
+    </div>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>

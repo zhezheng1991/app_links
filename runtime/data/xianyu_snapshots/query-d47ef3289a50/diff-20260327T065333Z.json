@@ -1,0 +1,22 @@
+{
+  "query": "16G DDR4 内存条",
+  "previous_snapshot": "2026-03-27T06:49:46.266364+00:00",
+  "current_snapshot": "2026-03-27T06:53:43.757637+00:00",
+  "sample_count": {
+    "previous": 0,
+    "current": 0,
+    "delta": 0
+  },
+  "median": {
+    "previous": null,
+    "current": null,
+    "delta": null
+  },
+  "range": {
+    "previous": null,
+    "current": null
+  },
+  "added": [],
+  "removed": [],
+  "changed": []
+}

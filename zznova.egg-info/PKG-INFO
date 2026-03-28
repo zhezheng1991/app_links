@@ -1,0 +1,50 @@
+Metadata-Version: 2.4
+Name: zznova
+Version: 0.1.0
+Summary: FastAPI service that hosts a DeepAgents-powered workspace assistant with skill management.
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: aiosqlite>=0.21.0
+Requires-Dist: deepagents>=0.0.10
+Requires-Dist: fastapi>=0.116.0
+Requires-Dist: httpx>=0.28.1
+Requires-Dist: pydantic-settings>=2.10.1
+Requires-Dist: python-dotenv>=1.1.1
+Requires-Dist: uvicorn[standard]>=0.35.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.4.0; extra == "dev"
+Requires-Dist: ruff>=0.12.0; extra == "dev"
+
+# ZZNova
+
+ZZNova 是一个运行在 macOS 本机上的 FastAPI 服务，集成 DeepAgents，提供以下能力：
+
+- 默认将本地工程目录作为代理的工作空间
+- 加载本地 skills 和在线导入后缓存的 skills
+- 通过 REST 接口管理 skills 与会话
+- 通过 WebSocket 提供流式聊天事件
+- 提供简单网页，用于查看和新增 skills，并显示流式对话结果
+
+## Quick Start
+
+1. 创建虚拟环境并安装依赖。
+1. 复制 `.env.example` 为 `.env`，修改 `WORKSPACE_ROOT` 和模型密钥。
+1. 启动服务：
+
+```bash
+uvicorn app.main:app --reload
+```
+
+1. 打开浏览器访问 `http://127.0.0.1:8000`。
+
+## Project Layout
+
+- `app/`: FastAPI 应用代码
+- `runtime/skills/local/`: 本地 skills
+- `runtime/skills/remote/`: 在线 skills 缓存
+- `runtime/data/`: SQLite 数据
+
+## Notes
+
+- 当前版本面向受信任的本机开发环境。
+- 默认不启用本地 shell 执行能力。
